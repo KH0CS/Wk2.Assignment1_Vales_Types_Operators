@@ -32,17 +32,38 @@ console.log(math);
 
 // 5. Write code to output the result of the comparison:
 // 5 is less than 10.
+console.log(Math.min(5, 10));
+
 
 // 6. Write code to output the result of the comparison:
 // 10 is greater than 5.
+console.log (Math.max(5, 10));
+
 
 // 7. Write code to output the result of the comparison:
 // "Apples" is NOT equal to "Oranges"
 
+let fruits = "Apples" !== "Oranges";
+console.log(fruits);
+
+
 // 8. Write code to output the result of the comparison:
 // 10 * 10 is greater than 50 AND 5 * 5 is less than 50
+let answer = (10 * 10 > 50) && (5 * 5 < 50);
+console.log(answer);
 
 // 9. Write code to output the result of the comparison:
 // 1 + 2 is greater than 5 OR 1 * 10 is greater than 5
+let OR = (1 + 2 > 5) || (1 * 10 > 5);
+console.log(OR);
 
 // 10. Write code that demonstrates an automatic type conversion as shown in Chapter 01.
+console.log(8 * null);
+
+console.log("5" - 1);
+
+console.log("5" + 1);
+
+console.log("five" * 2);
+
+console.log(false == 0);
