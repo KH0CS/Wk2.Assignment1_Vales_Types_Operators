@@ -28,6 +28,8 @@ console.log(greeting2);
 let math = 3 * 8 + 2;
 console.log(math);
 
+//added more info to page
+
 // 5. Write code to output the result of the comparison:
 // 5 is less than 10.
 
